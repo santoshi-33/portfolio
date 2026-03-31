@@ -1,0 +1,69 @@
+{
+  "name": "Santoshi Swain",
+  "title": "Full‑stack Developer · ML & Data Analytics",
+  "intro": "I build practical web apps and data/ML solutions—combining clean UI, solid APIs, and measurable outcomes. I enjoy working across Angular, Python, REST APIs, and analytics workflows.",
+  "about": "B.Tech (CSE) student with hands-on experience building full-stack projects and ML/data analytics work. I’ve worked on API-driven applications, dashboards, and machine learning prototypes—focusing on clean implementation, reliable data handling, and user-friendly interfaces.",
+  "contactPitch": "If you’re hiring or collaborating on a product/data project, I’d love to connect.",
+  "location": "India",
+  "focus": "Full‑stack apps, ML prototypes, and dashboards",
+  "primaryStack": "Angular · Python · FastAPI · SQL",
+  "strengths": "API design, data pipelines, clean UI, rapid prototyping",
+  "interests": ["Full‑stack development", "Machine learning", "Data analytics", "IoT", "Dashboards"],
+  "highlights": [
+    "Built API-driven apps (REST) with a focus on clean, maintainable implementation.",
+    "Worked on analytics dashboards and data workflows to improve visibility and decision-making.",
+    "Experience with ML classification/recommendation projects and end-to-end evaluation."
+  ],
+  "education": {
+    "school": "Swami Keshvanand Institute of Technology, Jaipur, Rajasthan",
+    "degree": "B.Tech in Computer Science & Engineering",
+    "period": "Apr 2023 – May 2026",
+    "cgpa": "9.19/10"
+  },
+  "skills": [
+    { "name": "Frontend", "items": ["Angular", "HTML", "CSS/SCSS", "JavaScript"] },
+    { "name": "Backend", "items": ["Python", "FastAPI", "Flask", "Django", "REST APIs"] },
+    { "name": "Data / ML", "items": ["Pandas", "NumPy", "scikit-learn", "Matplotlib", "Seaborn", "TensorFlow"] },
+    { "name": "Databases", "items": ["SQL", "Postman (API testing)"] },
+    { "name": "Tools", "items": ["Git/GitHub", "VS Code", "Jupyter Notebook", "Power BI"] },
+    { "name": "CS Fundamentals", "items": ["DBMS", "OOP", "Operating Systems", "Computer Networks", "DSA"] }
+  ],
+  "experience": [
+    {
+      "role": "Backend Engineer Intern",
+      "org": "Internship",
+      "location": "Jaipur, Rajasthan",
+      "period": "2025",
+      "bullets": [
+        "Built REST API endpoints and integrated data flows for a logistics/tracker-style application.",
+        "Worked with API testing/validation workflows to ensure reliable request/response handling."
+      ]
+    },
+    {
+      "role": "Freelance AI Developer",
+      "org": "Freelance",
+      "location": "Jaipur, Rajasthan",
+      "period": "2024–2025",
+      "bullets": [
+        "Developed ML prototypes for classification problems with clear evaluation and iteration loops.",
+        "Focused on turning notebooks into usable interfaces/workflows where applicable."
+      ]
+    },
+    {
+      "role": "Data Analyst Intern",
+      "org": "Internship",
+      "location": "Delhi (remote/hybrid)",
+      "period": "2024",
+      "bullets": [
+        "Built dashboards and structured analysis to track performance and surface insights.",
+        "Worked with cleaning and transforming datasets to support reporting."
+      ]
+    }
+  ],
+  "links": {
+    "email": "santoshiswain2003@gmail.com",
+    "github": "https://github.com/santoshi-33",
+    "linkedin": "https://www.linkedin.com/in/santoshi-swain-400v5215/"
+  }
+}
+

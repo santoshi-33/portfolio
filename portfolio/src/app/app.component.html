@@ -1,0 +1,227 @@
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="#" (click)="$event.preventDefault(); scrollTo('top')">
+      <span class="dot"></span>
+      <span class="name">Santoshi</span>
+    </a>
+
+    <nav class="nav">
+      <a href="#" (click)="$event.preventDefault(); scrollTo('about')">About</a>
+      <a href="#" (click)="$event.preventDefault(); scrollTo('skills')">Skills</a>
+      <a href="#" (click)="$event.preventDefault(); scrollTo('projects')">Projects</a>
+      <a href="#" (click)="$event.preventDefault(); scrollTo('experience')">Experience</a>
+      <a href="#" (click)="$event.preventDefault(); scrollTo('contact')">Contact</a>
+    </nav>
+
+    <div class="actions">
+      <button class="btn" type="button" (click)="toggleTheme()">
+        {{ theme() === 'dark' ? 'Light' : 'Dark' }} mode
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <div class="chip" *ngIf="githubStats() as s">
+          <span>GitHub</span>
+          <span>·</span>
+          <span>{{ s.publicRepos }} repos</span>
+          <span>·</span>
+          <span>{{ s.totalStars }} stars</span>
+          <span>·</span>
+          <span>updated {{ s.lastUpdated | date: 'MMM y' }}</span>
+        </div>
+
+        <h1 *ngIf="profile() as p">
+          {{ p.name }}
+          <span class="grad">·</span>
+          <span class="grad">{{ p.title }}</span>
+        </h1>
+
+        <p class="lead" *ngIf="profile() as p">{{ p.intro }}</p>
+
+        <div class="cta" *ngIf="profile() as p">
+          <a class="btn primary" [href]="p.links.github" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn" href="#" (click)="$event.preventDefault(); scrollTo('projects')">View projects</a>
+          <a class="btn" [href]="'mailto:' + p.links.email">Email</a>
+        </div>
+      </div>
+
+      <div class="hero-right card" *ngIf="profile() as p">
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <div>
+              <div class="kicker">Currently focused on</div>
+              <div class="focus">{{ p.focus }}</div>
+            </div>
+            <div class="status">
+              <span class="pulse"></span>
+              <span>Open to opportunities</span>
+            </div>
+          </div>
+
+          <div class="hero-card-grid">
+            <div class="stat">
+              <div class="label">Primary stack</div>
+              <div class="value">{{ p.primaryStack }}</div>
+            </div>
+            <div class="stat">
+              <div class="label">Strengths</div>
+              <div class="value">{{ p.strengths }}</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>About</h2>
+        <span class="chip" *ngIf="profile() as p">{{ p.location }}</span>
+      </div>
+
+      <div class="about card" *ngIf="profile() as p">
+        <div class="about-inner">
+          <div class="about-text">
+            <p class="p">{{ p.about }}</p>
+            <div class="highlights">
+              <div class="hl" *ngFor="let h of p.highlights">
+                <div class="hl-dot"></div>
+                <div class="hl-text">{{ h }}</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-meta">
+            <div class="meta">
+              <div class="meta-k">Education</div>
+              <div class="meta-v">{{ p.education.degree }}</div>
+              <div class="meta-s">{{ p.education.school }}</div>
+              <div class="meta-s">{{ p.education.period }}</div>
+              <div class="meta-s" *ngIf="p.education.cgpa">CGPA: {{ p.education.cgpa }}</div>
+            </div>
+
+            <div class="meta">
+              <div class="meta-k">Core interests</div>
+              <div class="tags">
+                <span class="tag" *ngFor="let t of p.interests">{{ t }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Skills</h2>
+        <span class="chip">Grouped for quick scanning</span>
+      </div>
+
+      <div class="grid cols-3" *ngIf="profile() as p">
+        <div class="skill card" *ngFor="let group of p.skills">
+          <div class="skill-title">{{ group.name }}</div>
+          <div class="tags">
+            <span class="tag" *ngFor="let s of group.items">{{ s }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Projects</h2>
+        <span class="chip">Curated from GitHub · duplicates removed</span>
+      </div>
+
+      <div class="grid cols-2">
+        <article class="project card" *ngFor="let p of featured()">
+          <div class="project-top">
+            <div>
+              <div class="project-name">{{ p.title }}</div>
+              <div class="project-sub">{{ p.oneLiner }}</div>
+            </div>
+            <div class="project-badges">
+              <span class="badge" *ngIf="p.language">{{ p.language }}</span>
+              <span class="badge">★ {{ p.stars }}</span>
+              <span class="badge">⎇ {{ p.forks }}</span>
+            </div>
+          </div>
+
+          <p class="project-desc">{{ p.description }}</p>
+
+          <div class="tags">
+            <span class="tag" *ngFor="let t of p.tech">{{ t }}</span>
+          </div>
+
+          <div class="project-actions">
+            <a class="btn primary" [href]="p.url" target="_blank" rel="noreferrer">Repo</a>
+            <a class="btn" *ngIf="p.homepage" [href]="p.homepage" target="_blank" rel="noreferrer">Live</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Experience</h2>
+        <span class="chip">Internships & roles</span>
+      </div>
+
+      <div class="grid cols-2" *ngIf="profile() as p">
+        <div class="xp card" *ngFor="let x of p.experience">
+          <div class="xp-top">
+            <div class="xp-role">{{ x.role }}</div>
+            <div class="xp-period">{{ x.period }}</div>
+          </div>
+          <div class="xp-org">{{ x.org }} · {{ x.location }}</div>
+          <ul class="xp-list">
+            <li *ngFor="let b of x.bullets">{{ b }}</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Contact</h2>
+        <span class="chip">Let’s build something useful</span>
+      </div>
+
+      <div class="contact card" *ngIf="profile() as p">
+        <div class="contact-inner">
+          <div>
+            <div class="contact-title">Get in touch</div>
+            <div class="contact-sub">{{ p.contactPitch }}</div>
+          </div>
+
+          <div class="contact-actions">
+            <a class="btn primary" [href]="'mailto:' + p.links.email">Email</a>
+            <a class="btn" [href]="p.links.github" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="btn" *ngIf="p.links.linkedin" [href]="p.links.linkedin" target="_blank" rel="noreferrer"
+              >LinkedIn</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div class="muted">© {{ year() | date: 'y' }} Santoshi Swain</div>
+      </footer>
+    </div>
+  </section>
+</main>
+

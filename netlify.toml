@@ -1,0 +1,18 @@
+# Netlify deploy for the Angular app in /portfolio
+# Connect this repo in Netlify; no need to set a custom base directory in the UI
+# (this file uses base = "portfolio").
+
+[build]
+  base = "portfolio"
+  command = "npm run build:prod"
+  # Output of `ng build` (application builder); relative to `base`
+  publish = "dist/portfolio/browser"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# SPA fallback (Angular client-side routes)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

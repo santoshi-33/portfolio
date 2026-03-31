@@ -1,0 +1,90 @@
+{
+  "featured": [
+    {
+      "title": "Scalar IDS",
+      "oneLiner": "CSV-based intrusion detection demo with ML API + results UI.",
+      "description": "Web app that lets users upload CSV network traffic datasets, sends them to a backend ML API for classification, and displays per-row labels, probabilities, summaries, and a local run history.",
+      "tech": ["REST API", "Machine learning", "CSV"],
+      "url": "https://github.com/santoshi-33/Scalar-IDS",
+      "language": "SCSS",
+      "stars": 1,
+      "forks": 1,
+      "updatedAt": "2026-03-20T17:09:50Z"
+    },
+    {
+      "title": "Digital Maturity Assessment",
+      "oneLiner": "Supplier digital maturity scoring model + insights.",
+      "description": "Digital maturity assessment for apparel manufacturing suppliers using a realistic mock dataset and scoring model (ERP/PLM/automation/tracking/IoT/RFID), with KPI summaries and recommendations.",
+      "tech": ["Python", "Data analytics", "Scoring model"],
+      "url": "https://github.com/santoshi-33/digital-maturity-assessment",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-03-31T17:07:59Z"
+    },
+    {
+      "title": "BlinkIT Grocery Dashboard",
+      "oneLiner": "Power BI dashboard for grocery performance.",
+      "description": "A real-time Power BI dashboard project analyzing BlinkIT grocery data with interactive KPIs and insights.",
+      "tech": ["Power BI", "Dashboard", "Analytics"],
+      "url": "https://github.com/santoshi-33/BlinkIT-Grocery-Dashboard",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2024-08-01T06:39:26Z"
+    },
+    {
+      "title": "Sonar Detector",
+      "oneLiner": "ML classification: rock vs mine sonar signals.",
+      "description": "Machine learning project for classifying sonar data into rocks vs minerals, including preprocessing, modeling, and evaluation.",
+      "tech": ["Jupyter Notebook", "scikit-learn", "Classification"],
+      "url": "https://github.com/santoshi-33/SONAR_DETECTOR",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2024-04-29T09:36:26Z"
+    },
+    {
+      "title": "IoT Home Automation System",
+      "oneLiner": "PIR-based IoT automation prototype.",
+      "description": "IoT-based Home Automation System utilizing PIR sensors to detect presence and trigger automated actions.",
+      "tech": ["IoT", "Sensors", "Automation"],
+      "url": "https://github.com/santoshi-33/IoT-Home-Automation-System",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2024-04-29T09:00:00Z"
+    },
+    {
+      "title": "Diwali Sales",
+      "oneLiner": "Sales analysis to find trends and segments.",
+      "description": "Analysis project to identify trends, popular products, and customer segments from sales data using notebooks and visualizations.",
+      "tech": ["Pandas", "Visualization", "Segmentation"],
+      "url": "https://github.com/santoshi-33/DIWALI_SALES",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2024-04-29T09:00:00Z"
+    },
+    {
+      "title": "SkinMatchAI",
+      "oneLiner": "ML-based skin tone detection (prototype).",
+      "description": "Prototype exploring skin tone detection using image analysis and ML models, with a focus on practical experimentation and evaluation.",
+      "tech": ["Machine learning", "Image analysis"],
+      "url": "https://github.com/santoshi-33/skinmatchai",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2025-01-01T00:00:00Z"
+    },
+    {
+      "title": "Django Ecommerce",
+      "oneLiner": "E-commerce backend features in Django.",
+      "description": "Django-based ecommerce learning project covering core patterns such as models, views, authentication, and CRUD flows.",
+      "tech": ["Django", "Python", "Auth"],
+      "url": "https://github.com/santoshi-33/complete-django-ecommerce",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2025-01-01T00:00:00Z"
+    }
+  ],
+  "hiddenDuplicates": ["santoshi-33/BOOK_RECOMMENDOR", "santoshi-33/BOOK_RECOMMENDOR_SYTEM"]
+}
+
